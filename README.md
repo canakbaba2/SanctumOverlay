@@ -34,7 +34,7 @@ The published app includes a **1.0 patch reference**. The playable campaign rout
 
 ## Updates
 
-Sanctum can check GitHub on startup and show a download link when a newer release is available. To apply an update, exit from the Windows system tray and replace the EXE. Keep `OverlayData` in the same folder to preserve your settings and progress.
+Sanctum can check GitHub on startup and show a download link when a newer release is available. To apply an update, exit from the Windows system tray and replace the EXE. Settings and progress live in `%LOCALAPPDATA%\SanctumOverlay`. If you are upgrading from an older build, Sanctum copies your existing `OverlayData` on first launch and leaves the original folder intact.
 
 ## Trade and Price Check
 
