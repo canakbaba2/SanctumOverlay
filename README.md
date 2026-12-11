@@ -1,14 +1,49 @@
-# SanctumOverlay
+<p align="center">
+  <img src="docs/media/sanctum-mark.png" alt="Sanctum door emblem" width="88">
+</p>
 
-SanctumOverlay is an unofficial, Turkish-language Windows companion for Path of Exile 2. The in-game overlay shows your current area, its level, and what to do next. The desktop app tracks campaign times and permanent rewards and includes Economy, Uniques, Item Bases, and a Crafting Simulator.
+<h1 align="center">SanctumOverlay</h1>
 
-## Getting started
+<p align="center">
+  A Turkish-language Path of Exile 2 companion for Windows<br>
+  Campaign guidance, market tools, and item reference in one portable app.
+</p>
 
-1. Download **SanctumOverlay.exe** from the [latest release](https://github.com/canakbaba2/SanctumOverlay/releases/latest).
-2. Put the EXE in a folder you can write to and open it. No installation is required.
-3. SanctumOverlay tries to find the game log automatically. If it cannot find it, open **Ayarlar (Settings) → Connect Game Log** and select `logs\Client.txt` in your Path of Exile 2 installation folder.
-4. For the best overlay experience, run Path of Exile 2 in **Borderless Windowed** mode. Press **Ctrl+Shift+F10** to show or hide the overlay.
+<p align="center">
+  <a href="https://github.com/canakbaba2/SanctumOverlay/releases/latest/download/SanctumOverlay.exe"><strong>Download for Windows</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/canakbaba2/SanctumOverlay/releases/latest">Latest release notes</a>
+</p>
 
-## Updating
+## What you can do
 
-Exit SanctumOverlay from the Windows system tray, then replace the EXE with the latest version. Keep the `OverlayData` folder in place to preserve your settings and campaign progress.
+| Tool | What it shows |
+| --- | --- |
+| **Campaign** | Area-by-area route, objectives, Area Level, boss references, and tracked permanent bonuses. |
+| **In-game overlay** | The current area and next objective, with a movable card and a configurable scale and opacity. |
+| **Economy** | League currency rates, recent trends, and a currency converter using poe.ninja data. |
+| **Items & Crafting** | Search Uniques and Item Bases, inspect modifiers, and test crafting steps in the simulator. |
+
+The published app includes a **1.0 patch reference**. The playable campaign route covers Acts 1–4. Item base and crafting modifier data use the archived 0.5.5.10 snapshot.
+
+## Get started
+
+1. Download `SanctumOverlay.exe` and move it to a folder you can write to. The app runs without an installer.
+2. Open Path of Exile 2 and SanctumOverlay. If the game log is not found automatically, use **Ayarlar (Settings) → Connect Game Log** to select `logs\Client.txt` in your PoE 2 installation.
+3. For the game overlay, use **Borderless Windowed** and press **Ctrl+Shift+F10** to show or hide the card.
+
+## Updates
+
+Sanctum can check GitHub on startup and show a download link when a newer release is available. To apply an update, exit from the Windows system tray and replace the EXE. Keep `OverlayData` in the same folder to preserve your settings and progress.
+
+## Development preview
+
+The upcoming **Trade** workspace adds manual searches alongside the in-game Price Check workflow. Choose a league and base, select modifiers from a searchable catalogue, and compare listings with item, equipment, and price filters. The screenshot below shows the development build. Check the release notes for features included in the current public download.
+
+![SanctumOverlay Trade workspace with aligned search filters and an in-app listing table](docs/media/trade-preview.png)
+
+## Feedback
+
+[Open an issue](https://github.com/canakbaba2/SanctumOverlay/issues/new) with the app version, the affected feature, and what you expected to see. A screenshot helps with layout issues.
+
+SanctumOverlay is an independent community project. It is not affiliated with or endorsed by Grinding Gear Games.
