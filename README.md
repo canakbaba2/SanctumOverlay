@@ -36,14 +36,17 @@ The published app includes a **1.0 patch reference**. The playable campaign rout
 
 Sanctum can check GitHub on startup and show a download link when a newer release is available. To apply an update, exit from the Windows system tray and replace the EXE. Keep `OverlayData` in the same folder to preserve your settings and progress.
 
-## Development preview
+## Trade and Price Check
 
-The upcoming **Trade** workspace adds manual searches alongside the in-game Price Check workflow. Choose a league and base, select modifiers from a searchable catalogue, and compare listings with item, equipment, and price filters. The screenshot below shows the development build. Check the release notes for features included in the current public download.
+Press **Ctrl+D** over an item in Path of Exile 2 to check comparable listings. Choose which modifiers to search for, set minimum or maximum rolls, and open the filtered results on the official Trade site.
 
-![SanctumOverlay Trade workspace with aligned search filters and an in-app listing table](docs/media/trade-preview.png)
+Use the **Trade** tab to search manually. Pick an Item Base or Unique, select multiple modifiers from the catalogue, or filter by item level, equipment stats, and price. The app shows the returned listings alongside your filters.
+
+![SanctumOverlay Trade workspace with themed catalogue selectors and an in-app listing table](docs/media/trade-preview.png)
 
 ## Feedback
 
 [Open an issue](https://github.com/canakbaba2/SanctumOverlay/issues/new) with the app version, the affected feature, and what you expected to see. A screenshot helps with layout issues.
 
 SanctumOverlay is an independent community project. It is not affiliated with or endorsed by Grinding Gear Games.
+
