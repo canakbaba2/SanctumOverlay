@@ -34,7 +34,11 @@ The published app includes a **1.0 patch reference**. The playable campaign rout
 
 ## Updates
 
-Sanctum can check GitHub on startup and show a download link when a newer release is available. To apply an update, exit from the Windows system tray and replace the EXE. Settings and progress live in `%LOCALAPPDATA%\SanctumOverlay`. If you are upgrading from an older build, Sanctum copies your existing `OverlayData` on first launch and leaves the original folder intact.
+Starting with v0.19.8, Sanctum checks for new releases on startup. Select **Güncelle ve yeniden başlat** when an update is available. Sanctum downloads and verifies the new EXE, replaces your existing copy and restarts in the same location.
+
+If you are using v0.19.7 or earlier, exit Sanctum from the Windows system tray and replace the existing EXE once with the [latest release](https://github.com/canakbaba2/SanctumOverlay/releases/latest).
+
+Settings and progress live in `%LOCALAPPDATA%\SanctumOverlay`. If you are upgrading from an older build, Sanctum copies your existing `OverlayData` on first launch and leaves the original folder intact.
 
 ## Trade and Price Check
 
